@@ -18,3 +18,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Peak Index in a Mountain Array](./LeetCode/Medium/Peak%20Index%20in%20a%20Mountain%20Array) - *Medium*
+
+## Stack
+- [Valid Parentheses](./LeetCode/Easy/Valid%20Parentheses) - *Easy*
